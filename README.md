@@ -31,5 +31,6 @@ Notes and settings from my own bench, written up to be useful to others:
 - **[Model painting](https://github.com/drak42/model-painting)**: preparing, priming, painting, weathering and sealing plastic kits, PLA and PETG prints and Lexan RC bodies.
 - **[Hobbywing](https://github.com/drak42/hobbywing-guides)**: every setting of the Fusion Pro, Fusion Pro Elite, AXE R2 and WP 1080 crawler systems, with LED Program Box codes and trail and crawling recommendations.
 - **[DumboRC DDF-350](https://github.com/drak42/dumborc-info)**: the radio's full menu, its receivers, and setting up a crawler with gyro, 4WS, winch and lights.
+- **[Traxxas TQi](https://github.com/drak42/traxxas-tqi-info)**: the radio's menu tree and LED codes, its receivers, TSM, Traxxas Link and setting up bashers, trail trucks and crawlers.
 
 Bug reports and ideas are welcome in each project's issues, and if one saves you a print, you can [buy me a coffee](https://buymeacoffee.com/drak42) ☕.
