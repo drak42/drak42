@@ -27,6 +27,11 @@ Each works on its own; use the steps you need. BatchSlicer and 3dprintmon share 
 
 My 3D-printable RC parts and builds are on **[YouMagine, as DraK42](https://youmagine.com/christopher-eslick901)**. Some are free and some are paid.
 
+| | |
+|:---:|:---:|
+| <a href="https://youmagine.com/designs/909e99c9-0bdf-472e-bdbe-034957cd1b58"><img src="https://raw.githubusercontent.com/drak42/drak42/main/images/sherpette.jpg" alt="Sherpette" width="360"><br><b>Sherpette</b></a> | <a href="https://youmagine.com/designs/2a7658aa-943d-4942-963a-ea3def86c8c1"><img src="https://raw.githubusercontent.com/drak42/drak42/main/images/swamp-boat.jpg" alt="1/10 RC Swamp Boat" width="360"><br><b>1/10 RC Swamp Boat</b></a> |
+| <a href="https://youmagine.com/designs/72be2b6c-c074-41cb-817a-dc630e5885e5"><img src="https://raw.githubusercontent.com/drak42/drak42/main/images/hoist-4-post.jpg" alt="RC 4 Post Car Hoist" width="360"><br><b>RC 4 Post Car Hoist</b></a> | <a href="https://youmagine.com/designs/8ba851f4-159e-4108-8c3e-0eac6c22bf12"><img src="https://raw.githubusercontent.com/drak42/drak42/main/images/fj40-hardtop.jpg" alt="FJ40 Hardtop" width="360"><br><b>FJ40 Hardtop</b></a> |
+
 - **Builds**: [Sherpette](https://youmagine.com/designs/909e99c9-0bdf-472e-bdbe-034957cd1b58), the 1/10 Sherp-style amphibious vehicle with soft edges, and the [1/10 RC Swamp Boat](https://youmagine.com/designs/2a7658aa-943d-4942-963a-ea3def86c8c1).
 - **Garage**: [2 post hoist](https://youmagine.com/designs/dbc9f638-93e5-4232-ac21-1eb4be506e23) and [4 post car hoist](https://youmagine.com/designs/72be2b6c-c074-41cb-817a-dc630e5885e5).
 - **FJ40**: [hardtop](https://youmagine.com/designs/8ba851f4-159e-4108-8c3e-0eac6c22bf12), [hardtop with opening rear doors](https://youmagine.com/designs/2fa3c473-0392-4a4d-b457-991538d4e125), [snorkel](https://youmagine.com/designs/e61a8090-b74a-4fe3-bf6b-33ab2574934f) and [scale roof rack](https://youmagine.com/designs/674fee2a-7803-453f-886d-f81c36e54f99).
