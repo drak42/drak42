@@ -1,6 +1,6 @@
 ### Hi, I'm Chris 👋
 
-RC crawlers, 3D printing, and the tools I build to spend less time between a model and a finished print. Everything here is free and open source.
+RC crawlers, 3D printing, and the tools I build to spend less time between a model and a finished print. The software here is free and open source.
 
 | | |
 |---|---|
@@ -22,6 +22,15 @@ RC crawlers, 3D printing, and the tools I build to spend less time between a mod
 ```
 
 Each works on its own; use the steps you need. BatchSlicer and 3dprintmon share one printer list, so each printer is set up once.
+
+#### RC designs on YouMagine
+
+My 3D-printable RC parts and builds are on **[YouMagine, as DraK42](https://youmagine.com/christopher-eslick901)**. Some are free and some are paid.
+
+- **Builds**: [Sherpette](https://youmagine.com/designs/909e99c9-0bdf-472e-bdbe-034957cd1b58), the 1/10 Sherp-style amphibious vehicle with soft edges, and the [1/10 RC Swamp Boat](https://youmagine.com/designs/2a7658aa-943d-4942-963a-ea3def86c8c1).
+- **Garage**: [2 post hoist](https://youmagine.com/designs/dbc9f638-93e5-4232-ac21-1eb4be506e23) and [4 post car hoist](https://youmagine.com/designs/72be2b6c-c074-41cb-817a-dc630e5885e5).
+- **FJ40**: [hardtop](https://youmagine.com/designs/8ba851f4-159e-4108-8c3e-0eac6c22bf12), [hardtop with opening rear doors](https://youmagine.com/designs/2fa3c473-0392-4a4d-b457-991538d4e125), [snorkel](https://youmagine.com/designs/e61a8090-b74a-4fe3-bf6b-33ab2574934f) and [scale roof rack](https://youmagine.com/designs/674fee2a-7803-453f-886d-f81c36e54f99).
+- **Wheels, bars and mounts**: [1.9 five-spoke beadlock crawler wheel](https://youmagine.com/designs/a7e7cc45-b5a1-46e1-80b9-3af8620bfae0), [F10-X classic roll bar](https://youmagine.com/designs/2294e066-4c8d-4c98-b01e-e6668300a4fe), [RSC Yota rear bed roll bar](https://youmagine.com/designs/d045e6d8-6d31-4191-9263-0e12cc6d2505) and [light bar mounts for roll cages](https://youmagine.com/designs/2dbad1dc-1b87-4b77-af71-a64ffa51ca83).
 
 #### Guides
 
